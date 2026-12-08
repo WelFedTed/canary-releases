@@ -3,4 +3,23 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-08
+
+First release.
+
+- Health score (0–100) for every component: system, CPU, memory, graphics
+  cards, drives and batteries, plus an overall score.
+- Drive health from NVMe health logs and SATA SMART data, including
+  reallocated, pending and uncorrectable sectors, wear, temperature and
+  drives that take seconds to answer. Sleeping drives are not woken.
+- Hardware problems Windows has logged: bad blocks, I/O retries, file system
+  corruption, hardware errors (WHEA), unexpected shutdowns, blue screens and
+  graphics driver resets.
+- `canary scan` prints a report in the terminal (`--json` for scripts, exit
+  code by health level).
+- Desktop dashboard with history charts, alerts and hardware events.
+- Background service (`canary service install`) for continuous monitoring,
+  with a tray icon and Windows notifications when a problem appears or gets
+  worse.
+- Optional web dashboard (`canary config set web.enabled true`).
+- Signed automatic updates from this repository.
