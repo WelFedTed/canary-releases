@@ -3,6 +3,10 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-09
+
+- The dashboard tells you when an update is available and shows what changed in each new release. Click Update to install it; Canary restarts on the new version.
+
 ## [0.1.1] - 2026-12-08
 
 - Drive pages show the drive's volume letters, e.g. "SSD · 512 GB · USB (G:)".
