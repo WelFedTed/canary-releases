@@ -3,6 +3,10 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.4] - 2026-12-09
+
+- Once the background service is installed, click "Background service" in the dashboard's status bar to see whether it's running and to restart or uninstall it. If the service is stopped, the banner at the top offers to start it again.
+
 ## [0.1.3] - 2026-12-09
 
 - A graphics card that Windows lists more than once (seen with one GTX 1050 listed four times) shows up once. Cards are now told apart by the PCI slot they're in, so two identical cards still show as two.
