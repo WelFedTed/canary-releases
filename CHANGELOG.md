@@ -3,6 +3,11 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.6] - 2026-12-11
+
+- CPU temperature, on Intel CPUs and AMD Ryzen and newer, with a Watch at 90°C and a Warning at 98°C. It's read through the PawnIO driver, which installing the service now installs if it's missing (and uninstalling removes, if Canary installed it). Set `monitor.cpu_temp_driver` to `false` to leave the driver alone. `canary licenses` shows the license of the PawnIO modules Canary includes.
+- `canary service install` starts the tray icon straight away, instead of at the next sign-in.
+
 ## [0.1.5] - 2026-12-11
 
 - Alerts can go to your phone or a chat channel: set an ntfy topic (`canary config set alerts.ntfy_url https://ntfy.sh/<topic>`) or a webhook URL (`alerts.webhook_url`; Slack and Discord URLs work as they are). `canary notify test` sends a test alert to every channel.
