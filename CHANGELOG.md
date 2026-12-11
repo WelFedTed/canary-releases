@@ -3,6 +3,14 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.7] - 2026-12-11
+
+- A light theme. Settings > Appearance picks Auto (follows Windows), Light or Dark; the choice is per user and applies straight away.
+
+- The background service uses about 9 MB of memory instead of 30. NVIDIA's monitoring library, which takes 20 MB that the driver never gives back, now runs in a helper process that closes 30 seconds after its last use.
+
+- A Settings page in the dashboard: Windows notifications and the alert level, ntfy and webhook alerts with a "Send test alert" button, the web dashboard (on or off, this PC or the network, port, its links), other PCs, automatic updates and the CPU temperature driver. The service uses saved settings straight away, so the web dashboard starts and stops without a restart. Only administrators can change settings.
+
 ## [0.1.6] - 2026-12-11
 
 - CPU temperature, on Intel CPUs and AMD Ryzen and newer, with a Watch at 90°C and a Warning at 98°C. It's read through the PawnIO driver, which installing the service now installs if it's missing (and uninstalling removes, if Canary installed it). Set `monitor.cpu_temp_driver` to `false` to leave the driver alone. `canary licenses` shows the license of the PawnIO modules Canary includes.
