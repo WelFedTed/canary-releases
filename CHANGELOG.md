@@ -3,6 +3,10 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.8] - 2026-12-11
+
+- After installing an update, the service is back within seconds. Windows waited up to 10 minutes to restart it when there had been several updates in a day. (This takes effect for updates after this version.)
+
 ## [0.1.7] - 2026-12-11
 
 - A light theme. Settings > Appearance picks Auto (follows Windows), Light or Dark; the choice is per user and applies straight away.
