@@ -3,6 +3,12 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.5] - 2026-12-11
+
+- Alerts can go to your phone or a chat channel: set an ntfy topic (`canary config set alerts.ntfy_url https://ntfy.sh/<topic>`) or a webhook URL (`alerts.webhook_url`; Slack and Discord URLs work as they are). `canary notify test` sends a test alert to every channel.
+- The web dashboard can show several PCs: list the other PCs' dashboard addresses in `web.peers`, and a bar at the top shows each PC with its score. Click one to see its components and alerts. When the dashboard listens on the network (`web.bind`), Canary allows it through Windows Firewall on private and domain networks.
+- A drive whose error count keeps growing reminds you at most once a day, instead of notifying again on every scan.
+
 ## [0.1.4] - 2026-12-09
 
 - Once the background service is installed, click "Background service" in the dashboard's status bar to see whether it's running and to restart or uninstall it. If the service is stopped, the banner at the top offers to start it again.
