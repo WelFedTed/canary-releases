@@ -3,6 +3,16 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.14] - 2026-12-12
+
+- Maintenance and repair recommendations, with a button for each:
+  - Low free space on a volume (stricter for C:, which Windows needs for updates), with Open storage settings. Drive cards show each volume's free space.
+  - A volume that Windows hasn't optimized for over 45 days: TRIM on an SSD, or defragmenting a fragmented hard drive, with Optimize now. Not offered for failing or USB drives.
+  - TRIM turned off for the whole PC, with Turn TRIM on.
+  - A volume marked to be repaired at the next restart.
+  - File system damage that needs an offline repair offers Repair at next restart. When Check for errors finds problems it can't fix while the volume is in use, it sets that repair up.
+  - Windows Update failing to install the same update again and again, with Repair Windows files.
+
 ## [0.1.13] - 2026-12-12
 
 - A Copy button on each finding copies it ready to share. The text has the level and title, the component (with its model and drive letters), the advice, and the Canary version and PC name. "Copy for sharing" in the right-click menu does the same.
