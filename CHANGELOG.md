@@ -3,6 +3,11 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.12] - 2026-12-12
+
+- Right-click to copy in the app: a card's name and details, values in Details ("Copy" or "Copy with label"), findings, notes, hardware events, SMART rows or the whole table, alerts, and sidebar entries.
+- "Check for updates" in the tray icon's menu. It opens the dashboard, which checks and shows the result, or offers to install.
+
 ## [0.1.11] - 2026-12-12
 
 - The System card is now the Windows card. It tracks how long the PC takes to start (the firmware stage, then Windows up to the sign-in screen), to sign in, for startup apps to settle, to shut down and to restart, with history charts. It gives advice when:
