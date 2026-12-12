@@ -3,6 +3,17 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.10] - 2026-12-12
+
+- A Motherboard card, with the board's model and BIOS version and date. It warns when the CMOS battery needs replacing: the clock had lost its time at startup (flat) or Windows keeps putting it forward by minutes (getting weak). It also shows sudden power losses (no blue screen, no power button: usually the power supply) and corrected PCIe errors.
+- Findings can now offer a test or repair, with a button and its progress and result:
+  - **Drives:** "Start the drive's self-test" (the drive's own extended test, for SATA and most USB drives) when there are signs that could be the drive or its connection. The last self-test result is shown, and a failed one is Critical. "Check D: for errors" (`chkdsk /scan`) when Windows reports file system damage, unless the drive itself is failing: then it says to copy files off first.
+  - **Windows:** "Repair Windows files" (DISM, then SFC) after repeated crashes or damage on C:.
+  - **Memory:** the memory test button, as before.
+  - **CPU and GPU:** what to do: a stability test with BIOS defaults, or a clean driver reinstall.
+- New warning signs: file system damage now shows on the drive it's on, drives that disconnect unexpectedly, blue screens that point to the CPU (CLOCK_WATCHDOG_TIMEOUT) or the graphics driver (VIDEO_TDR_FAILURE and others), the firmware holding the CPU back, and a GPU fan that has stopped while the card is hot. 13th and 14th gen Intel CPUs with signs of instability get advice about the BIOS fix.
+- Blue screens are no longer also counted as unexpected shutdowns. Freezes that needed the power button are shown on their own.
+
 ## [0.1.9] - 2026-12-12
 
 - Canary now looks for the signs of failing RAM that show up on PCs without ECC memory: blue screens with stop codes that bad RAM causes (MEMORY_MANAGEMENT, PAGE_FAULT_IN_NONPAGED_AREA and others), and different programs crashing with access violations or heap corruption. Until now it only counted ECC-corrected errors, which most PCs can't report.
