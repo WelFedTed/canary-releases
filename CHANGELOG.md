@@ -3,6 +3,23 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.11] - 2026-12-12
+
+- The System card is now the Windows card. It tracks how long the PC takes to start (the firmware stage, then Windows up to the sign-in screen), to sign in, for startup apps to settle, to shut down and to restart, with history charts. It gives advice when:
+  - startup is slow, or has slowed down since earlier months, with what held it up, such as devices and drivers;
+  - the firmware (BIOS) stage is slow;
+  - startup apps keep the PC busy after sign-in, naming the slowest, with a button that opens Settings > Apps > Startup;
+  - a shutdown or restart didn't finish, or shutdowns are slow;
+  - updates are waiting for a restart.
+  Startup measurements need the background service.
+- Firmware and driver checks, once a day in the service:
+  - **CPU:** the microcode it runs, compared with the newest Intel has published.
+  - **13th and 14th gen Intel CPUs:** without the 0x12B fix, a warning to update the BIOS.
+  - **Drives:** known bad firmware (Samsung 980 PRO and 990 PRO, Crucial MX500) is flagged.
+  - **Windows Update offers:** firmware for the PC or a drive, and graphics drivers newer than the one installed, get a button that opens Optional updates.
+  - **Graphics driver:** flagged when it is over a year old.
+- A shutdown that hung and was turned off is no longer counted as a sudden power loss on the Motherboard card.
+
 ## [0.1.10] - 2026-12-12
 
 - A Motherboard card, with the board's model and BIOS version and date. It warns when the CMOS battery needs replacing: the clock had lost its time at startup (flat) or Windows keeps putting it forward by minutes (getting weak). It also shows sudden power losses (no blue screen, no power button: usually the power supply) and corrected PCIe errors.
