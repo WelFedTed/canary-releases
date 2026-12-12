@@ -3,6 +3,10 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.13] - 2026-12-12
+
+- A Copy button on each finding copies it ready to share. The text has the level and title, the component (with its model and drive letters), the advice, and the Canary version and PC name. "Copy for sharing" in the right-click menu does the same.
+
 ## [0.1.12] - 2026-12-12
 
 - Right-click to copy in the app: a card's name and details, values in Details ("Copy" or "Copy with label"), findings, notes, hardware events, SMART rows or the whole table, alerts, and sidebar entries.
