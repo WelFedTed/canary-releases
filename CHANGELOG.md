@@ -3,6 +3,12 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.9] - 2026-12-12
+
+- Canary now looks for the signs of failing RAM that show up on PCs without ECC memory: blue screens with stop codes that bad RAM causes (MEMORY_MANAGEMENT, PAGE_FAULT_IN_NONPAGED_AREA and others), and different programs crashing with access violations or heap corruption. Until now it only counted ECC-corrected errors, which most PCs can't report.
+- When those signs add up, Memory shows "Run a memory test" with a button that opens Windows Memory Diagnostic. A test that passes clears it; crashes after a passed test suggest a longer test with MemTest86.
+- Blue screens show the stop code's name, and the event lists keep the newest events of each kind, so a flood of one (a failing drive's bad blocks) no longer hides the rest.
+
 ## [0.1.8] - 2026-12-11
 
 - After installing an update, the service is back within seconds. Windows waited up to 10 minutes to restart it when there had been several updates in a day. (This takes effect for updates after this version.)
