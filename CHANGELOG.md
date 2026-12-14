@@ -3,6 +3,11 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.15] - 2026-12-14
+
+- Submitted to winget as BashfulBuck.Canary. Once it is accepted, `winget install BashfulBuck.Canary` installs Canary and `winget upgrade` keeps it current.
+- Settings > Apps now shows the version that is actually installed. Before, it kept showing the version first installed after Canary updated itself. The publisher is now listed as Bashful Buck.
+
 ## [0.1.14] - 2026-12-12
 
 - Maintenance and repair recommendations, with a button for each:
