@@ -3,6 +3,11 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.16] - 2026-12-18
+
+- Canary asks once, when the dashboard first opens, whether you'd like to share data to help improve it. It's off unless you choose Share data, and you can see exactly what's shared before you decide. A report is sent once a month and after updates: PC and part models, drive health figures, what Canary found or couldn't read, and where it crashed, with a random ID. It never includes names, serial numbers, files, drive letters or other apps. Change it any time in Settings; turning it off deletes what was shared.
+- `canary scan --json` says which step failed when a battery can't be read, and whether the PC is a laptop.
+
 ## [0.1.15] - 2026-12-14
 
 - Submitted to winget as BashfulBuck.Canary. Once it is accepted, `winget install BashfulBuck.Canary` installs Canary and `winget upgrade` keeps it current.
