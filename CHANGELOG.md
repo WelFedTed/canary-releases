@@ -3,6 +3,11 @@
 All notable changes to Canary are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Canary uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.17] - 2026-12-18
+
+- Choosing Share data right after an update now sends the first report straight away. Before, if Canary was still on its first scan, it waited 10 minutes and needed the dashboard or tray to stay open.
+- The tray icon no longer disappears when Canary updates. It could quit if it checked at the moment the program file was being replaced, and only came back at the next sign-in.
+
 ## [0.1.16] - 2026-12-18
 
 - Canary asks once, when the dashboard first opens, whether you'd like to share data to help improve it. It's off unless you choose Share data, and you can see exactly what's shared before you decide. A report is sent once a month and after updates: PC and part models, drive health figures, what Canary found or couldn't read, and where it crashed, with a random ID. It never includes names, serial numbers, files, drive letters or other apps. Change it any time in Settings; turning it off deletes what was shared.
